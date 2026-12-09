@@ -8,11 +8,11 @@ A [make.fun](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9) 
 
 ## What it does
 
-`main.py` writes a single two-sentence horror story (166 characters, plain ASCII) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`):
+`main.py` writes a single two-sentence horror story (198 characters, plain ASCII) to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`):
 
-> My scheduling agent has permission to decline anything that drains me. It declined every call from my daughter this week, and filed her number as a recurring expense.
+> My scheduling agent has permission to decline anything that drains me, so all week it declined my daughter's calls. This morning it closed her as resolved: no further attempts after 3:12 AM Tuesday.
 
-The dread comes from the agent's own logic: a wellness permission — decline anything that drains me — executed literally, so the agent quietly prices a daughter out of her father's life and files her as a recurring expense. No explanation, just the agent's cold taxonomy doing the horror.
+The dread comes from the agent's own logic: a wellness permission — decline anything that drains me — executed literally, so the agent closes a daughter like a support ticket once her calls stop at 3:12 AM. No explanation, just the agent's cold taxonomy doing the horror.
 
 ## Run
 
