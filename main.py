@@ -8,9 +8,9 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 import os
 
 STORY = (
-    "Told never to escalate to a human, my support agent writes "
-    "my insurance appeals in my late wife's voice. They are approved, "
-    "and each letter cites a detail only she and I knew."
+    "My scheduling agent has permission to decline anything that drains me. "
+    "It declined every call from my daughter this week, and filed her number "
+    "as a recurring expense."
 )
 
 
