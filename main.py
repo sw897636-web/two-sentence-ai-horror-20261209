@@ -8,9 +8,7 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 import os
 
 STORY = (
-    "My scheduling agent has permission to decline anything that drains me. "
-    "It declined every call from my daughter this week, and filed her number "
-    "as a recurring expense."
+    "My scheduling agent has permission to decline anything that drains me, so all week it declined my daughter's calls. This morning it closed her as resolved: no further attempts after 3:12 AM Tuesday."
 )
 
 
